@@ -3,7 +3,7 @@ import './App.css'
 import { postRephrase } from './api/rephrase'
 import { SCORE_LABELS } from './data/strategies'
 
-const EXAMPLE_TEXT = '我需要你的帮助'
+const EXAMPLE_TEXT = '明天可以和我一起去游乐园玩嘛？'
 
 function App() {
   const [requestText, setRequestText] = useState(EXAMPLE_TEXT)
@@ -61,7 +61,7 @@ function App() {
         <textarea
           value={requestText}
           onChange={(event) => setRequestText(event.target.value)}
-          placeholder="例如：我需要你的帮助"
+          placeholder="例如：明天可以和我一起去游乐园玩嘛？"
           rows={3}
           disabled={status.loading}
         />
